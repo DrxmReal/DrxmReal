@@ -1,23 +1,102 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m DrxmReal"></picture>
+<img src="assets/dr4m-banner.svg" width="100%" alt="DR4M — Rust, C++, C#, C" />
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="28.954%" alt=""></picture><a href="https://github.com/DrxmReal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="16.014%" alt="github"></picture></a><a href="https://discord.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="16.552%" alt="discord"></picture></a><a href="mailto:tube83001@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="9.523%" alt="mail"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="28.954%" alt=""></picture>
+<br />
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=1000&color=E6EDF3&center=true&vCenter=true&width=520&height=34&lines=0x00+%2F%2F+DrxmReal+%E2%80%94+from+VN;systems+%C2%B7+reverse+engineering+%C2%B7+native+tooling;close+to+the+metal%2C+zero+noise." alt="Typing" />
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
+<br />
 
-<a href="https://github.com/DrxmReal/SLK-Unlocker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-slk-unlocker-dark.svg"><img src="assets/project-slk-unlocker-light.svg" width="49%" alt="SLK-Unlocker"></picture></a>&nbsp;<a href="https://github.com/DrxmReal/WhoziaoHub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-whoziaohub-dark.svg"><img src="assets/project-whoziaohub-light.svg" width="49%" alt="WhoziaoHub"></picture></a>
+<img src="https://img.shields.io/badge/ORIGIN-VN-0d1117?style=flat-square&labelColor=ffffff" alt="Origin VN" />
+<img src="https://img.shields.io/badge/PALETTE-0x00%20%2F%200xFF-0d1117?style=flat-square&labelColor=161b22" alt="Monochrome" />
+<img src="https://komarev.com/ghpvc/?username=DrxmReal&label=TRACE&color=0d1117&style=flat-square" alt="Profile Views" />
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
+</div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
+---
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
+```rust
+pub struct Profile<'a> {
+    handle:   &'a str,
+    alias:    &'a str,
+    origin:   &'a str,
+    stack:    [&'a str; 4],
+    focus:    [&'a str; 3],
+    palette:  (u32, u32),
+}
 
-<a href="https://github.com/DrxmReal?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="All repositories"></picture></a>
+pub const DR4M: Profile = Profile {
+    handle:   "DrxmReal",
+    alias:    "Dr4m",
+    origin:   "VN",
+    stack:    ["Rust", "C++", "C#", "C"],
+    focus:    ["Systems", "Reverse Engineering", "Native Tooling"],
+    palette:  (0x000000, 0xFFFFFF),
+};
+```
 
-<a href="https://metawka.github.io/expressive-profile/?from=DrxmReal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+---
+
+### `01 // ARSENAL`
+
+<div align="center">
+
+![Rust](https://img.shields.io/badge/01-RUST-0d1117?style=for-the-badge&labelColor=ffffff)
+![C++](https://img.shields.io/badge/02-C%2B%2B-0d1117?style=for-the-badge&labelColor=ffffff)
+![C#](https://img.shields.io/badge/03-C%23-0d1117?style=for-the-badge&labelColor=ffffff)
+![C](https://img.shields.io/badge/04-C-0d1117?style=for-the-badge&labelColor=ffffff)
+
+</div>
+
+<br />
+
+| `#` | Language | Domain |
+| :---: | :--- | :--- |
+| `01` | **Rust** | Memory-safe systems, concurrency, zero-cost abstractions, native tooling |
+| `02` | **C++** | High-throughput native code, hooks, OS internals, deterministic control |
+| `03` | **C#** | .NET desktop utilities, native interop (`P/Invoke`), rapid tooling |
+| `04` | **C** | Bare-metal primitives, ABI boundaries, direct memory layout |
+
+---
+
+### `02 // SELECTED REPOS`
+
+| Repo | Stack | Scope |
+| :--- | :---: | :--- |
+| [**`SLK-SteamTools`**](https://github.com/DrxmReal/SLK-SteamTools) | `C++` | Core native hook & low-level Steam toolset |
+| [**`minisearch`**](https://github.com/DrxmReal/minisearch) | `Rust` | Fast Windows Spotlight-style launcher via Everything IPC |
+| [**`SLK-Unlocker`**](https://github.com/DrxmReal/SLK-Unlocker) | `Native` | Desktop manager, plugin integration & utility suite |
+| [**`WhoziaoHub`**](https://github.com/DrxmReal/WhoziaoHub) | `Data` | Depot manifest library & index |
+
+---
+
+### `03 // TELEMETRY`
+
+<div align="center">
+
+<img height="168" src="https://github-readme-stats-fast.vercel.app/api?username=DrxmReal&show_icons=true&bg_color=0d1117&title_color=ffffff&text_color=b3b3b3&icon_color=ffffff&border_color=30363d&ring_color=ffffff&rank_icon=github" alt="DrxmReal GitHub Stats" />
+<img height="168" src="https://streak-stats.demolab.com?user=DrxmReal&background=0D1117&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E6EDF3&sideLabels=8B949E&dates=6E7681" alt="DrxmReal Streak Stats" />
+
+<br /><br />
+
+<img width="92%" src="https://ssr-contributions-svg.vercel.app/_/DrxmReal?chart=3dbar&gap=0.5&scale=2&flatten=2&animation=wave&animation_duration=4&animation_delay=0.06&animation_amplitude=18&animation_frequency=0.1&animation_wave_center=0_3&format=svg&weeks=36&dark=true&colors=161b22,3f444c,7a828c,c4ccd4,ffffff" alt="DrxmReal 3D Monochrome Contributions" />
+
+</div>
+
+---
+
+<div align="center">
+
+<a href="https://github.com/DrxmReal?tab=repositories">
+  <img src="https://img.shields.io/badge/REPOS-DrxmReal-0d1117?style=for-the-badge&labelColor=ffffff&logo=github&logoColor=0d1117" alt="Repositories" />
+</a>
+<a href="mailto:tube83001@gmail.com">
+  <img src="https://img.shields.io/badge/MAIL-CONTACT-0d1117?style=for-the-badge&labelColor=ffffff&logo=gmail&logoColor=0d1117" alt="Mail" />
+</a>
+
+<br /><br />
+
+<sub><code>0x000000</code> · <code>0xFFFFFF</code> — <b>Dr4m</b> // VN</sub>
 
 </div>

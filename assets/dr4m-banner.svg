@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" fill="none" role="img" aria-label="DR4M — Rust, C++, C#, C">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#161B22" stroke-width="0.75"/>
+    </pattern>
+    <radialGradient id="vignette" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#080A0D" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#050608" stop-opacity="0.88"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect x="0.5" y="0.5" width="899" height="219" rx="6"/>
+    </clipPath>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      }
+      .display {
+        font-family: 'JetBrains Mono', 'SFMono-Regular', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      }
+      .pulse {
+        animation: pulse 2.4s ease-in-out infinite;
+      }
+      .blink {
+        animation: blink 1.15s steps(2, start) infinite;
+      }
+      .scanline {
+        animation: scan 5.5s linear infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.25; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes scan {
+        0% { transform: translateX(-260px); }
+        100% { transform: translateX(920px); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- Base Obsidian Surface -->
+    <rect width="900" height="220" fill="#080A0D"/>
+    <rect width="900" height="220" fill="url(#grid)"/>
+    <rect width="900" height="220" fill="url(#vignette)"/>
+
+    <!-- Subtle Vertical Framing Guides -->
+    <line x1="28" y1="50" x2="28" y2="170" stroke="#1E232B" stroke-width="1"/>
+    <line x1="872" y1="50" x2="872" y2="170" stroke="#1E232B" stroke-width="1"/>
+
+    <!-- Horizontal Structural Hairlines -->
+    <line x1="0" y1="50" x2="900" y2="50" stroke="#1F242C" stroke-width="1"/>
+    <line x1="0" y1="170" x2="900" y2="170" stroke="#1F242C" stroke-width="1"/>
+
+    <!-- Animated Monochrome Light Sweep on Top Rail -->
+    <rect class="scanline" x="0" y="49.5" width="220" height="1.2" fill="url(#sweep)"/>
+
+    <!-- Corner Technical Brackets -->
+    <path d="M 14 24 L 14 14 L 24 14" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.2"/>
+    <path d="M 876 14 L 886 14 L 886 24" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.2"/>
+    <path d="M 14 196 L 14 206 L 24 206" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.2"/>
+    <path d="M 876 206 L 886 206 L 886 196" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.2"/>
+
+    <!-- Top Metadata Bar -->
+    <text x="34" y="33" fill="#8B949E" font-size="10.5" letter-spacing="2.4" class="mono">0x00 // DRXMREAL</text>
+    <text x="866" y="33" fill="#8B949E" font-size="10.5" letter-spacing="2.2" text-anchor="end" class="mono">VN · 000000 / FFFFFF</text>
+
+    <!-- Center Flanking Precision Marks -->
+    <line x1="168" y1="103" x2="262" y2="103" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="262" y="101.5" width="3" height="3" fill="#FFFFFF" fill-opacity="0.65"/>
+    <line x1="638" y1="103" x2="732" y2="103" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="635" y="101.5" width="3" height="3" fill="#FFFFFF" fill-opacity="0.65"/>
+
+    <!-- Ghost Editorial Watermark -->
+    <text x="459" y="131" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1.2" font-size="96" font-weight="800" letter-spacing="20" text-anchor="middle" class="display">DR4M</text>
+
+    <!-- Primary Hero Wordmark -->
+    <text x="458" y="116" fill="#FFFFFF" font-size="56" font-weight="800" letter-spacing="16" text-anchor="middle" class="display">DR4M</text>
+
+    <!-- Core Stack Subtitle + Blinking Cursor -->
+    <text x="444" y="147" fill="#B3B3B3" font-size="12.5" font-weight="500" letter-spacing="4.2" text-anchor="middle" class="mono">RUST · C++ · C# · C</text>
+    <rect class="blink" x="572" y="136.5" width="7" height="12" fill="#FFFFFF"/>
+
+    <!-- Bottom Metadata Bar -->
+    <text x="34" y="196" fill="#8B949E" font-size="10" letter-spacing="2.2" class="mono">SYSTEMS / NATIVE / LOW-LEVEL / REVERSE ENGINEERING</text>
+    <circle class="pulse" cx="732" cy="192.5" r="3" fill="#FFFFFF"/>
+    <text x="866" y="196" fill="#E6EDF3" font-size="10" letter-spacing="2.2" text-anchor="end" class="mono">STATUS: ACTIVE</text>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.5" y="0.5" width="899" height="219" rx="6" stroke="#262B33" stroke-width="1"/>
+</svg>
