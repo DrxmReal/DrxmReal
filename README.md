@@ -16,7 +16,7 @@
 
 ---
 
-<img align="right" src="assets/anime-side.png" width="210" alt="Dr4m Monochrome Anime" />
+<img align="right" src="assets/anime-side-v2.png" height="385" alt="Dr4m OC Standing" />
 
 ```rust
 pub struct Profile<'a> {
@@ -92,7 +92,7 @@ pub const DR4M: Profile = Profile {
 
 <div align="center">
 
-<img src="assets/anime-chibi.png" width="108" alt="Dr4m Monochrome Chibi" />
+<img src="assets/anime-chibi-v2.png" width="126" alt="Dr4m OC Chibi" />
 
 <br /><br />
 
