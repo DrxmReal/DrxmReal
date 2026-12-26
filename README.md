@@ -16,6 +16,8 @@
 
 ---
 
+<img align="right" src="assets/anime-side.png" width="210" alt="Dr4m Monochrome Anime" />
+
 ```rust
 pub struct Profile<'a> {
     handle:   &'a str,
@@ -35,6 +37,8 @@ pub const DR4M: Profile = Profile {
     palette:  (0x000000, 0xFFFFFF),
 };
 ```
+
+<br clear="right" />
 
 ---
 
@@ -87,6 +91,10 @@ pub const DR4M: Profile = Profile {
 ---
 
 <div align="center">
+
+<img src="assets/anime-chibi.png" width="108" alt="Dr4m Monochrome Chibi" />
+
+<br /><br />
 
 <a href="https://github.com/DrxmReal?tab=repositories">
   <img src="https://img.shields.io/badge/REPOS-DrxmReal-0d1117?style=for-the-badge&labelColor=ffffff&logo=github&logoColor=0d1117" alt="Repositories" />
