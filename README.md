@@ -14,7 +14,7 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider-v2.svg" width="100%" alt="" />
 
 <img align="right" src="assets/anime-side-v7.webp" height="385" alt="Dr4m OC Standing" />
 
@@ -40,7 +40,7 @@ pub const DR4M: Profile = Profile {
 
 <br clear="right" />
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider-v2.svg" width="100%" alt="" />
 
 ### `01 // ARSENAL`
 
@@ -62,7 +62,7 @@ pub const DR4M: Profile = Profile {
 | `03` | **C#** | .NET desktop utilities, native interop (`P/Invoke`), rapid tooling |
 | `04` | **C** | Bare-metal primitives, ABI boundaries, direct memory layout |
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider-v2.svg" width="100%" alt="" />
 
 ### `02 // SELECTED REPOS`
 
@@ -75,7 +75,7 @@ pub const DR4M: Profile = Profile {
 | [**`slk-steam-monitor`**](https://github.com/DrxmReal/slk-steam-monitor) | `CI / Data` | Automated Steam client pattern, IPC & protobuf tracker | `AUTO` |
 | [**`WhoziaoHub`**](https://github.com/DrxmReal/WhoziaoHub) | `Data` | Depot manifest library & index | `DATA` |
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider-v2.svg" width="100%" alt="" />
 
 ### `03 // TOOLCHAIN`
 
@@ -105,7 +105,7 @@ pub const DR4M: Profile = Profile {
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider-v2.svg" width="100%" alt="" />
 
 <div align="center">
 
