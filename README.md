@@ -14,7 +14,7 @@
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <img align="right" src="assets/anime-side-v6.webp" height="385" alt="Dr4m OC Standing" />
 
@@ -40,7 +40,7 @@ pub const DR4M: Profile = Profile {
 
 <br clear="right" />
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ### `01 // ARSENAL`
 
@@ -62,20 +62,37 @@ pub const DR4M: Profile = Profile {
 | `03` | **C#** | .NET desktop utilities, native interop (`P/Invoke`), rapid tooling |
 | `04` | **C** | Bare-metal primitives, ABI boundaries, direct memory layout |
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ### `02 // SELECTED REPOS`
 
-| Repo | Stack | Scope |
-| :--- | :---: | :--- |
-| [**`SLK-SteamTools`**](https://github.com/DrxmReal/SLK-SteamTools) | `C++` | Core native hook & low-level Steam toolset |
-| [**`minisearch`**](https://github.com/DrxmReal/minisearch) | `Rust` | Fast Windows Spotlight-style launcher via Everything IPC |
-| [**`SLK-Unlocker`**](https://github.com/DrxmReal/SLK-Unlocker) | `Native` | Desktop manager, plugin integration & utility suite |
-| [**`WhoziaoHub`**](https://github.com/DrxmReal/WhoziaoHub) | `Data` | Depot manifest library & index |
+| Repo | Stack | Scope | Status |
+| :--- | :---: | :--- | :---: |
+| [**`SLK-SteamTools`**](https://github.com/DrxmReal/SLK-SteamTools) | `C++` | Core native hook & low-level Steam toolset | `CORE` |
+| [**`minisearch`**](https://github.com/DrxmReal/minisearch) | `Rust` | Fast Windows Spotlight-style launcher via Everything IPC | `ACTIVE` |
+| [**`MiniCord-Next`**](https://github.com/DrxmReal/MiniCord-Next) | `Rust / TS` | Ultra-fast Tauri v2 Discord client, Gateway WS & native media | `ACTIVE` |
+| [**`SLK-Unlocker`**](https://github.com/DrxmReal/SLK-Unlocker) | `Tauri / C++` | Desktop manager, Millennium plugin & utility suite | `RELEASE` |
+| [**`slk-steam-monitor`**](https://github.com/DrxmReal/slk-steam-monitor) | `CI / Data` | Automated Steam client pattern, IPC & protobuf tracker | `AUTO` |
+| [**`WhoziaoHub`**](https://github.com/DrxmReal/WhoziaoHub) | `Data` | Depot manifest library & index | `DATA` |
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
-### `03 // TELEMETRY`
+### `03 // TOOLCHAIN`
+
+| Layer | Environment & Instruments |
+| :--- | :--- |
+| **`Compilers`** | Cargo / `rustc` · MSVC · Clang · CMake · .NET SDK |
+| **`Runtimes`** | Win32 / NT Native API · Tauri v2 · WebView2 · IPC |
+| **`RE / Debug`** | x64dbg · IDA / Ghidra · Frida · Pattern Scanning · Packet Analysis |
+| **`Workbench`** | Windows 11 · WezTerm · PowerShell · Linux |
+
+<div align="center">
+
+<img src="assets/dr4m-peeker-v1.webp" width="100%" alt="Dr4m OC Peeker" />
+
+</div>
+
+### `04 // TELEMETRY`
 
 <div align="center">
 
@@ -88,7 +105,7 @@ pub const DR4M: Profile = Profile {
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
 

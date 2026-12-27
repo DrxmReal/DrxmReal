@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="16" viewBox="0 0 900 16" fill="none">
+  <defs>
+    <linearGradient id="pulse" x1="0" y1="8" x2="900" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="32%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="68%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="10" y1="8" x2="890" y2="8" stroke="#30363d" stroke-width="1"/>
+  <line x1="10" y1="8" x2="890" y2="8" stroke="url(#pulse)" stroke-width="1.4"/>
+  <rect x="4" y="6" width="5" height="4" fill="#c8d0da" fill-opacity="0.78"/>
+  <rect x="891" y="6" width="5" height="4" fill="#c8d0da" fill-opacity="0.78"/>
+</svg>
