@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/dr4m-hero-v9.webp" width="100%" alt="DR4M — Rust, C++, C#, C" />
+<img src="assets/dr4m-hero-v10.webp" width="100%" alt="DR4M — Rust, C++, C#, C" />
 
 <br />
 
@@ -16,7 +16,7 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<img align="right" src="assets/anime-side-v6.webp" height="385" alt="Dr4m OC Standing" />
+<img align="right" src="assets/anime-side-v7.webp" height="385" alt="Dr4m OC Standing" />
 
 ```rust
 pub struct Profile<'a> {
@@ -88,7 +88,7 @@ pub const DR4M: Profile = Profile {
 
 <div align="center">
 
-<img src="assets/dr4m-peeker-v1.webp" width="100%" alt="Dr4m OC Peeker" />
+<img src="assets/dr4m-peeker-v2.webp" width="100%" alt="Dr4m OC Peeker" />
 
 </div>
 
@@ -109,7 +109,7 @@ pub const DR4M: Profile = Profile {
 
 <div align="center">
 
-<img src="assets/anime-chibi-v6.webp" width="126" alt="Dr4m OC Chibi" />
+<img src="assets/anime-chibi-v7.webp" width="126" alt="Dr4m OC Chibi" />
 
 <br /><br />
 
