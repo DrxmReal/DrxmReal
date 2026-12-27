@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/dr4m-hero-v8.webp" width="100%" alt="DR4M — Rust, C++, C#, C" />
+<img src="assets/dr4m-hero-v9.webp" width="100%" alt="DR4M — Rust, C++, C#, C" />
 
 <br />
 
