@@ -46,10 +46,7 @@ pub const DR4M: Profile = Profile {
 
 <div align="center">
 
-![Rust](https://img.shields.io/badge/01-RUST-0d1117?style=for-the-badge&labelColor=ffffff)
-![C++](https://img.shields.io/badge/02-C%2B%2B-0d1117?style=for-the-badge&labelColor=ffffff)
-![C#](https://img.shields.io/badge/03-C%23-0d1117?style=for-the-badge&labelColor=ffffff)
-![C](https://img.shields.io/badge/04-C-0d1117?style=for-the-badge&labelColor=ffffff)
+<img src="assets/lang-rust.svg" height="34" alt="Rust" />&nbsp;&nbsp;<img src="assets/lang-cpp.svg" height="34" alt="C++" />&nbsp;&nbsp;<img src="assets/lang-cs.svg" height="34" alt="C#" />&nbsp;&nbsp;<img src="assets/lang-c.svg" height="34" alt="C" />
 
 </div>
 
