@@ -96,6 +96,12 @@ pub const DR4M: Profile = Profile {
 
 <div align="center">
 
+<a href="https://discord.gg/nJ9PFqG8">
+  <img width="96%" src="https://dr4m.tech/api/presence.svg" alt="Dr4m Live Discord Presence" />
+</a>
+
+<br /><br />
+
 <img height="168" src="https://github-readme-stats-fast.vercel.app/api?username=DrxmReal&show_icons=true&bg_color=0d1117&title_color=ffffff&text_color=b3b3b3&icon_color=ffffff&border_color=30363d&ring_color=ffffff&rank_icon=github" alt="DrxmReal GitHub Stats" />
 <img height="168" src="https://streak-stats.demolab.com?user=DrxmReal&background=0D1117&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E6EDF3&sideLabels=8B949E&dates=6E7681" alt="DrxmReal Streak Stats" />
 
