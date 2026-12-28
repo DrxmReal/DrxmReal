@@ -119,15 +119,7 @@ pub const DR4M: Profile = Profile {
 
 <br /><br />
 
-<a href="https://github.com/DrxmReal?tab=repositories">
-  <img src="https://img.shields.io/badge/REPOS-DrxmReal-0d1117?style=for-the-badge&labelColor=ffffff&logo=github&logoColor=0d1117" alt="Repositories" />
-</a>
-<a href="https://dr4m.tech">
-  <img src="https://img.shields.io/badge/WEB-dr4m.tech-0d1117?style=for-the-badge&labelColor=ffffff&logo=cloudflare&logoColor=0d1117" alt="Website" />
-</a>
-<a href="mailto:im@dr4m.tech">
-  <img src="https://img.shields.io/badge/MAIL-im%40dr4m.tech-0d1117?style=for-the-badge&labelColor=ffffff&logo=gmail&logoColor=0d1117" alt="Mail" />
-</a>
+<a href="https://github.com/DrxmReal?tab=repositories"><img src="assets/btn-repos.svg" height="34" alt="Repositories" /></a>&nbsp;&nbsp;<a href="https://dr4m.tech"><img src="assets/btn-web.svg" height="34" alt="Website" /></a>&nbsp;&nbsp;<a href="mailto:im@dr4m.tech"><img src="assets/btn-mail.svg" height="34" alt="Mail" /></a>
 
 <br /><br />
 

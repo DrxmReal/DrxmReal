@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="198" height="34" viewBox="0 0 198 34" fill="none">
+  <defs>
+    <clipPath id="btnClip"><rect x="0.5" y="0.5" width="197" height="33" rx="4"/></clipPath>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sweep { animation: glide 4s ease-in-out infinite; animation-delay: 0s; }
+    .icon-anim { transform-origin: 21px 17px; animation: octoBob 4s ease-in-out infinite; animation-delay: 0s; }
+    .dot { animation: pulse 4s ease-in-out infinite; animation-delay: 0s; }
+    .border-hi { animation: rimGlow 4s ease-in-out infinite; animation-delay: 0s; }
+    @keyframes glide {
+      0%, 10%  { transform: translateX(-90px) skewX(-22deg); opacity: 0; }
+      18%      { opacity: 1; }
+      46%      { transform: translateX(250px) skewX(-22deg); opacity: 1; }
+      52%,100% { transform: translateX(250px) skewX(-22deg); opacity: 0; }
+    }
+    @keyframes octoBob {
+      0%, 10%, 44%, 100% { transform: translateY(0px) rotate(0deg) scale(1); }
+      20%                { transform: translateY(-1.8px) rotate(-7deg) scale(1.09); }
+      30%                { transform: translateY(-0.5px) rotate(5deg) scale(1.05); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.35; }
+      24%      { opacity: 1; }
+      50%      { opacity: 0.45; }
+    }
+    @keyframes rimGlow {
+      0%, 100% { stroke-opacity: 0.32; }
+      26%      { stroke-opacity: 0.85; }
+      52%      { stroke-opacity: 0.32; }
+    }
+  </style>
+
+  <g clip-path="url(#btnClip)">
+    <rect x="0" y="0" width="88" height="34" fill="#ffffff"/>
+    <rect x="88" y="0" width="110" height="34" fill="#0d1117"/>
+    <!-- Animated GitHub Octocat Icon -->
+    <g class="icon-anim">
+      <g transform="translate(13, 9) scale(0.68)">
+        <path fill="#080a0d" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+      </g>
+    </g>
+    <text x="57" y="21" text-anchor="middle" fill="#080a0d" font-size="11" font-weight="800" letter-spacing="1.2" class="mono">REPOS</text>
+    <text x="139" y="21" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700" letter-spacing="1.1" class="mono">DRXMREAL</text>
+    <circle cx="187" cy="17" r="2.2" fill="#ffffff" class="dot"/>
+    <!-- Sweeping Monochrome Light Sheen -->
+    <rect x="0" y="0" width="64" height="34" fill="url(#sheen)" class="sweep"/>
+  </g>
+  <rect x="0.5" y="0.5" width="197" height="33" rx="4" stroke="#ffffff" stroke-width="1" class="border-hi"/>
+</svg>
