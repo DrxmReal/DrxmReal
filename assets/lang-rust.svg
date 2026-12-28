@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="34" viewBox="0 0 126 34" fill="none">
+  <defs>
+    <clipPath id="bClip"><rect x="0.5" y="0.5" width="125" height="33" rx="4"/></clipPath>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sweep { animation: glide 4s ease-in-out infinite; animation-delay: 0s; }
+    .dot { animation: pulse 4s ease-in-out infinite; animation-delay: 0s; }
+    .rim { animation: rimGlow 4s ease-in-out infinite; animation-delay: 0s; }
+    @keyframes glide {
+      0%, 8%   { transform: translateX(-75px) skewX(-22deg); opacity: 0; }
+      15%      { opacity: 1; }
+      42%      { transform: translateX(175px) skewX(-22deg); opacity: 1; }
+      48%,100% { transform: translateX(175px) skewX(-22deg); opacity: 0; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.35; }
+      22%      { opacity: 1; }
+      48%      { opacity: 0.42; }
+    }
+    @keyframes rimGlow {
+      0%, 100% { stroke-opacity: 0.30; }
+      22%      { stroke-opacity: 0.88; }
+      48%      { stroke-opacity: 0.30; }
+    }
+    .gear-spin { transform-origin: 21px 17px; animation: spinGear 10s linear infinite; }
+    .r-core { transform-origin: 21px 17px; animation: rBeat 4s ease-in-out infinite; animation-delay: 0s; }
+    @keyframes spinGear { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes rBeat {
+      0%, 10%, 42%, 100% { transform: scale(1); }
+      22%                { transform: scale(1.10); }
+    }
+  </style>
+
+  <g clip-path="url(#bClip)">
+    <rect x="0" y="0" width="42" height="34" fill="#ffffff"/>
+    <rect x="42" y="0" width="84" height="34" fill="#0d1117"/>
+    <g class="gear-spin">
+      <path d="M 30.30,17.00 L 30.25,17.92 L 32.27,18.73 L 31.90,20.33 L 29.74,20.19 L 29.38,21.04 L 28.94,21.84 L 30.40,23.45 L 29.38,24.73 L 27.49,23.66 L 26.80,24.27 L 26.05,24.81 L 26.67,26.89 L 25.20,27.60 L 23.95,25.82 L 23.07,26.07 L 22.17,26.23 L 21.82,28.37 L 20.18,28.37 L 19.83,26.23 L 18.93,26.07 L 18.05,25.82 L 16.80,27.60 L 15.33,26.89 L 15.95,24.81 L 15.20,24.27 L 14.51,23.66 L 12.62,24.73 L 11.60,23.45 L 13.06,21.84 L 12.62,21.04 L 12.26,20.19 L 10.10,20.33 L 9.73,18.73 L 11.75,17.92 L 11.70,17.00 L 11.75,16.08 L 9.73,15.27 L 10.10,13.67 L 12.26,13.81 L 12.62,12.96 L 13.06,12.16 L 11.60,10.55 L 12.62,9.27 L 14.51,10.34 L 15.20,9.73 L 15.95,9.19 L 15.33,7.11 L 16.80,6.40 L 18.05,8.18 L 18.93,7.93 L 19.83,7.77 L 20.18,5.63 L 21.82,5.63 L 22.17,7.77 L 23.07,7.93 L 23.95,8.18 L 25.20,6.40 L 26.67,7.11 L 26.05,9.19 L 26.80,9.73 L 27.49,10.34 L 29.38,9.27 L 30.40,10.55 L 28.94,12.16 L 29.38,12.96 L 29.74,13.81 L 31.90,13.67 L 32.27,15.27 L 30.25,16.08 Z" fill="#080a0d"/>
+      <circle cx="21" cy="17" r="7.2" fill="#ffffff"/>
+      <circle cx="21" cy="17" r="6.1" stroke="#080a0d" stroke-width="1.2" fill="none"/>
+      <circle cx="21" cy="9.9" r="0.95" fill="#ffffff"/>
+      <circle cx="27.7" cy="14.8" r="0.95" fill="#ffffff"/>
+      <circle cx="25.2" cy="22.8" r="0.95" fill="#ffffff"/>
+      <circle cx="16.8" cy="22.8" r="0.95" fill="#ffffff"/>
+      <circle cx="14.3" cy="14.8" r="0.95" fill="#ffffff"/>
+    </g>
+    <g class="r-core">
+      <text x="21" y="20.7" text-anchor="middle" fill="#080a0d" font-size="11.5" font-weight="800" class="mono">R</text>
+    </g>
+    <text x="80" y="21" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" letter-spacing="1.4" class="mono">RUST</text>
+    <circle cx="115" cy="17" r="2.1" fill="#ffffff" class="dot"/>
+    <rect x="0" y="0" width="52" height="34" fill="url(#sheen)" class="sweep"/>
+  </g>
+  <rect x="0.5" y="0.5" width="125" height="33" rx="4" stroke="#ffffff" stroke-width="1" class="rim"/>
+</svg>
