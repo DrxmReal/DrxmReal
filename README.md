@@ -23,7 +23,7 @@ pub struct Profile<'a> {
     handle:   &'a str,
     alias:    &'a str,
     origin:   &'a str,
-    stack:    [&'a str; 4],
+    stack:    [&'a str; 5],
     focus:    [&'a str; 3],
     palette:  (u32, u32),
 }
@@ -32,7 +32,7 @@ pub const DR4M: Profile = Profile {
     handle:   "DrxmReal",
     alias:    "Dr4m",
     origin:   "VN",
-    stack:    ["Rust", "C++", "C#", "C"],
+    stack:    ["Rust", "C++", "C#", "C", "Blood"],
     focus:    ["Systems", "Reverse Engineering", "Native Tooling"],
     palette:  (0x000000, 0xFFFFFF),
 };
@@ -46,7 +46,7 @@ pub const DR4M: Profile = Profile {
 
 <div align="center">
 
-<img src="assets/lang-rust.svg" height="34" alt="Rust" />&nbsp;&nbsp;<img src="assets/lang-cpp.svg" height="34" alt="C++" />&nbsp;&nbsp;<img src="assets/lang-cs.svg" height="34" alt="C#" />&nbsp;&nbsp;<img src="assets/lang-c.svg" height="34" alt="C" />
+<img src="assets/lang-rust.svg" height="34" alt="Rust" />&nbsp;&nbsp;<img src="assets/lang-cpp.svg" height="34" alt="C++" />&nbsp;&nbsp;<img src="assets/lang-cs.svg" height="34" alt="C#" />&nbsp;&nbsp;<img src="assets/lang-c.svg" height="34" alt="C" />&nbsp;&nbsp;<a href="https://blood-lang.org"><img src="assets/lang-blood.svg" height="34" alt="Blood" /></a>
 
 </div>
 
@@ -58,6 +58,7 @@ pub const DR4M: Profile = Profile {
 | `02` | **C++** | High-throughput native code, hooks, OS internals, deterministic control |
 | `03` | **C#** | .NET desktop utilities, native interop (`P/Invoke`), rapid tooling |
 | `04` | **C** | Bare-metal primitives, ABI boundaries, direct memory layout |
+| `05` | [**Blood**](https://blood-lang.org) | GC-free memory safety without lifetimes, typed effects (`needs`/`fails`), sub-second native/Wasm compiler |
 
 <img src="assets/divider-v2.svg" width="100%" alt="" />
 
@@ -78,7 +79,7 @@ pub const DR4M: Profile = Profile {
 
 | Layer | Environment & Instruments |
 | :--- | :--- |
-| **`Compilers`** | Cargo / `rustc` · MSVC · Clang · CMake · .NET SDK |
+| **`Compilers`** | Cargo / `rustc` · MSVC · Clang · CMake · .NET SDK · `blood` |
 | **`Runtimes`** | Win32 / NT Native API · Tauri v2 · WebView2 · IPC |
 | **`RE / Debug`** | x64dbg · IDA / Ghidra · Frida · Pattern Scanning · Packet Analysis |
 | **`Workbench`** | Windows 11 · WezTerm · PowerShell · Linux |
