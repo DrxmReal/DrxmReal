@@ -10,7 +10,7 @@
 
 <img src="https://img.shields.io/badge/ORIGIN-VN-0d1117?style=flat-square&labelColor=ffffff" alt="Origin VN" />
 <img src="https://img.shields.io/badge/PALETTE-0x00%20%2F%200xFF-0d1117?style=flat-square&labelColor=161b22" alt="Monochrome" />
-<img src="https://komarev.com/ghpvc/?username=DrxmReal&label=TRACE&color=0d1117&style=flat-square" alt="Profile Views" />
+<img src="https://dr4m.tech/api/trace.svg" alt="Profile Trace" />
 
 </div>
 
@@ -70,8 +70,8 @@ pub const DR4M: Profile = Profile {
 | [**`minisearch`**](https://github.com/DrxmReal/minisearch) | `Rust` | Fast Windows Spotlight-style launcher via Everything IPC | `ACTIVE` |
 | [**`MiniCord-Next`**](https://github.com/DrxmReal/MiniCord-Next) | `Rust / TS` | Ultra-fast Tauri v2 Discord client, Gateway WS & native media | `ACTIVE` |
 | [**`SLK-Unlocker`**](https://github.com/DrxmReal/SLK-Unlocker) | `Tauri / C++` | Desktop manager, Millennium plugin & utility suite | `RELEASE` |
-| [**`slk-steam-monitor`**](https://github.com/DrxmReal/slk-steam-monitor) | `CI / Data` | Automated Steam client pattern, IPC & protobuf tracker | `AUTO` |
-| [**`WhoziaoHub`**](https://github.com/DrxmReal/WhoziaoHub) | `Data` | Depot manifest library & index | `DATA` |
+| [**`avelion-releases`**](https://github.com/DrxmReal/avelion-releases) | `Native` | AVELION desktop launcher & runtime distribution | `RELEASE` |
+| [**`slk-steam-monitor`**](https://github.com/DrxmReal/slk-steam-monitor) | `TOML / CI` | Automated Steam client pattern, IPC & protobuf tracker | `AUTO` |
 
 <img src="assets/divider-v2.svg" width="100%" alt="" />
 
@@ -100,12 +100,11 @@ pub const DR4M: Profile = Profile {
 
 <br /><br />
 
-<img height="168" src="https://github-readme-stats-fast.vercel.app/api?username=DrxmReal&show_icons=true&bg_color=0d1117&title_color=ffffff&text_color=b3b3b3&icon_color=ffffff&border_color=30363d&ring_color=ffffff&rank_icon=github" alt="DrxmReal GitHub Stats" />
-<img height="168" src="https://streak-stats.demolab.com?user=DrxmReal&background=0D1117&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E6EDF3&sideLabels=8B949E&dates=6E7681" alt="DrxmReal Streak Stats" />
+<img width="47.5%" src="https://dr4m.tech/api/stats.svg" alt="DrxmReal System Telemetry" />&nbsp;<img width="47.5%" src="https://dr4m.tech/api/streak.svg" alt="DrxmReal Streak Engine" />
 
 <br /><br />
 
-<img width="92%" src="https://ssr-contributions-svg.vercel.app/_/DrxmReal?chart=3dbar&gap=0.5&scale=2&flatten=2&animation=wave&animation_duration=4&animation_delay=0.06&animation_amplitude=18&animation_frequency=0.1&animation_wave_center=0_3&format=svg&weeks=36&dark=true&colors=161b22,3f444c,7a828c,c4ccd4,ffffff" alt="DrxmReal 3D Monochrome Contributions" />
+<img width="96%" src="https://dr4m.tech/api/contrib.svg" alt="DrxmReal 3D Isometric Contribution Matrix" />
 
 </div>
 
@@ -113,7 +112,7 @@ pub const DR4M: Profile = Profile {
 
 <div align="center">
 
-<img src="assets/anime-chibi-v8.webp" width="126" alt="Dr4m OC Chibi" />
+<img src="assets/kurone-smug-60fps.webp" width="140" alt="Kurone 60FPS Live2D Mascot" />
 
 <br /><br />
 
