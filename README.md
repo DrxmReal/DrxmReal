@@ -70,7 +70,7 @@ pub const DR4M: Profile = Profile {
 | [**`minisearch`**](https://github.com/DrxmReal/minisearch) | `Rust` | Fast Windows Spotlight-style launcher via Everything IPC | `ACTIVE` |
 | [**`MiniCord-Next`**](https://github.com/DrxmReal/MiniCord-Next) | `Rust / TS` | Ultra-fast Tauri v2 Discord client, Gateway WS & native media | `ACTIVE` |
 | [**`SLK-Unlocker`**](https://github.com/DrxmReal/SLK-Unlocker) | `Tauri / C++` | Desktop manager, Millennium plugin & utility suite | `RELEASE` |
-| [**`avelion-releases`**](https://github.com/DrxmReal/avelion-releases) | `Native` | AVELION desktop launcher & runtime distribution | `RELEASE` |
+| [**`sekaipop-windows`**](https://github.com/DrxmReal/sekaipop-windows) | `Rust / C++` | Wallpaper-reactive Spotlight launcher & HUD for Windows 11 | `ACTIVE` |
 | [**`slk-steam-monitor`**](https://github.com/DrxmReal/slk-steam-monitor) | `TOML / CI` | Automated Steam client pattern, IPC & protobuf tracker | `AUTO` |
 
 <img src="assets/divider-v2.svg" width="100%" alt="" />
